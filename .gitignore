@@ -22,3 +22,7 @@ zip_audit/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Arquivos internos de trabalho (nao publicar)
+/.harness/
+/AGENTS.md
